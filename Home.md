@@ -1,0 +1,18 @@
+## CDN MAP
+
+
+### Alpha Version
+This version is only for testers. Don't use it in production site.
+
+| javascript | css | img path |
+| ---------- | --- | -------- |
+|`http://brainleaf.github.io/shareMeUp/cdn/alpha/latest/js/sharemeup.js`|`http://brainleaf.github.io/shareMeUp/cdn/alpha/latest/css/sharemeup.min.css`|`http://brainleaf.github.io/shareMeUp/cdn/alpha/latest/img/sharemeup/`|
+
+
+***
+
+### Version 0 series
+
+| javascript | css | img path |
+| ---------- | --- | -------- |
+|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/sharemeup.js`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/css/sharemeup.min.css`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/img/sharemeup/`|
