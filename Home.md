@@ -11,11 +11,21 @@ This version is only for testers. Don't use it in production site. We use this d
 
 ***
 
-### Version 0 series
+### Version 0 series (current version)
 
-Stable version will be released in the next days
+Version 0.x.x is the alpha and beta version of the first official main release
 
 | javascript | css | img path |
 | ---------- | --- | -------- |
-|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/sharemeup.js`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/css/sharemeup.min.css`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/img/sharemeup/`|
-|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/js/sharemeup.js`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/css/sharemeup.min.css`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/img/sharemeup/`|
+|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/sharemeup.js`<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/jquery.sharemeup.js`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/css/sharemeup.min.css`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/img/sharemeup/`|
+
+
+***
+
+
+### Version 1 series (future release)
+This main release will be the first stable release of ShareMeUp. This version will be released in the next days.
+
+| javascript | css | img path |
+| ---------- | --- | -------- |
+|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v1/latest-stable/js/sharemeup.js`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v1/latest-stable/css/sharemeup.min.css`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v1/latest-stable/img/sharemeup/`|
