@@ -13,6 +13,8 @@ This version is only for testers. Don't use it in production site. We use this d
 
 ### Version 0 series
 
+Stable version will be released in the next days
+
 | javascript | css | img path |
 | ---------- | --- | -------- |
 |**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/sharemeup.js`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/css/sharemeup.min.css`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/img/sharemeup/`|
