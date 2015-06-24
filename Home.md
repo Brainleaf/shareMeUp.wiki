@@ -2,7 +2,7 @@
 
 
 ### Alpha Version
-This version is only for testers. Don't use it in production site.
+This version is only for testers. Don't use it in production site. We use this directory only for developing tests and sometimes could be empty
 
 | javascript | css | img path |
 | ---------- | --- | -------- |
