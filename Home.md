@@ -18,4 +18,4 @@ Stable version will be released in the next days
 | javascript | css | img path |
 | ---------- | --- | -------- |
 |**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/js/sharemeup.js`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/css/sharemeup.min.css`|**beta version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/beta/img/sharemeup/`|
-|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest/js/sharemeup.js`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest/css/sharemeup.min.css`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest/img/sharemeup/`|
+|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/js/sharemeup.js`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/css/sharemeup.min.css`|**latest stable version**<br>`http://brainleaf.github.io/shareMeUp/cdn/v0/latest-stable/img/sharemeup/`|
