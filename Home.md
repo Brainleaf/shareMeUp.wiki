@@ -24,7 +24,7 @@ Version 0.x.x is the alpha and beta version of the first official main release
 
 
 ### Version 1 series (current version)
-This main release will be the first stable release of ShareMeUp. This version will be released in the next days.
+This is the current main release. 
 
 | javascript | css | img path |
 | ---------- | --- | -------- |
