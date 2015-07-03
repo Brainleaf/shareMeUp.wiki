@@ -1,0 +1,16 @@
+## ShareMeUp Widgets
+
+ShareMeUp Widgets (availables from version 1.1.0) are generated from file *dist/js/sharemeup.js* and are based on our plugin.<br>
+On this page you can find some documentation about widgets usage.
+
+## Widgets API
+
+```html
+<script src="cdnlink/js/sharemeup.js"></script>
+```
+
+### Options
+
+| Name | Values | Default | Description |
+| ----------- | ------ | ------- | ----------- |
+| **async** | true/false | true | *this option you can choose if you want widget loaded on window load or on document ready* |
