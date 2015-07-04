@@ -20,3 +20,4 @@ On this page you can find some documentation about widgets usage.
 | **iconStyle** | "default", "hexagon", "rounded" | "default" | *the icons style*|
 | **widget** | false, "topBar", "bottomBar", "leftBar", "rightBar" | false | *share widget*|
 | **widgetStyle** | "transparent", "black", "dark", "light", "white" | "light"| *share widget style*|
+| **useCss** | true/false | true | *auto include ShareMeUp css*|
