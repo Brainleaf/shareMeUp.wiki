@@ -13,6 +13,7 @@ On this page you can find some documentation about widgets usage.
 
 | Name | Values | Default | Description |
 | ----------- | ------ | ------- | ----------- |
-| **async** | true/false | true | *this option you can choose if you want widget loaded on window load or on document ready* |
-| **style** | "default","hexagon","rounded" | "default" | *the icons style*<br> **this option is deprecated from version 1.1.0 and will be completely removed from the next main release** |
-| **iconStyle** | "default","hexagon","rounded" | "default" | *the icons style*|
+| **async** | ``` true/false ``` | ``` true ``` | *using this option you can choose if you want widget loaded on window load or on document ready* |
+| **style** | ``` "default","hexagon","rounded" ``` |``` "default" ``` | *the icons style*<br> **this option is deprecated from version 1.1.0 and will be completely removed from the next main release** |
+| **iconStyle** | ``` "default","hexagon","rounded" ``` | ``` "default" ``` | *the icons style*|
+| **widget** | ``` false,"topBar","bottomBar","leftBar","rightBar" ``` | ``` false ``` | *share widget*|
