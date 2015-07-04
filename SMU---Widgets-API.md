@@ -19,4 +19,4 @@ On this page you can find some documentation about widgets usage.
 | **style** | "default", "hexagon", "rounded" | "default" | *the icons style*<br> **this option is deprecated from version 1.1.0 and will be completely removed from the next main release** |
 | **iconStyle** | "default", "hexagon", "rounded" | "default" | *the icons style*|
 | **widget** | false, "topBar", "bottomBar", "leftBar", "rightBar" | false | *share widget*|
-| **widgetStyle** | "transparent", "black", "dark", "light", "white" | false | *share widget*|
+| **widgetStyle** | "transparent", "black", "dark", "light", "white" | "light"| *share widget style*|
